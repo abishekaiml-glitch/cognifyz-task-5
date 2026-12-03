@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Smart Task Manager</h1>
+            <p>Organize your daily activities</p>
+        </header>
+
+        <div class="task-box">
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a new task..."
+                    required
+                >
+
+                <button type="submit">+ Add Task</button>
+            </form>
+
+            <div class="stats">
+                <div>
+                    <h2 id="totalTasks">0</h2>
+                    <p>Total Tasks</p>
+                </div>
+
+                <div>
+                    <h2 id="completedTasks">0</h2>
+                    <p>Completed</p>
+                </div>
+
+                <div>
+                    <h2 id="pendingTasks">0</h2>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <h2 class="list-title">My Tasks</h2>
+
+            <p id="statusMessage" role="status"></p>
+
+            <div id="taskList"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
